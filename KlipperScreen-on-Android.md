@@ -150,3 +150,11 @@ Now reload & start KlipperScreen. And hopefully you will get KlipperScreen runni
 sudo systemctl daemon-reload
 sudo service KlipperScreen start
 ```
+
+
+If you do not have touch on your device try this
+```
+After you start the App press Device Configuration
+then 
+Mouse Emulation->Mouse Emulation Mode->Large (Tablets)->OK->OK
+```
