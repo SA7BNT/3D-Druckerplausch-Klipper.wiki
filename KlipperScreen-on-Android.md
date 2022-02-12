@@ -159,11 +159,18 @@ then
 Mouse Emulation->Mouse Emulation Mode->Large (Tablets)->OK->OK
 ```
 
-```
-If you whant to remove the overlay for Ctrl / Alt / Shift
+If you whant to remove the overlay "Ctrl / Alt / Shift"
+
 Remove USB from device
-Tab on second screen 
+Restart the app
+Tab on second upcomming screen
+
 ![photo_2022-02-12 19 28 28](https://user-images.githubusercontent.com/35367117/153723771-2fc8882d-43b6-4e38-968a-b6343c87a98f.jpeg)
+
 You will now see
+
 ![photo_2022-02-12 19 28 33](https://user-images.githubusercontent.com/35367117/153723784-63cce828-ec1c-4e57-903e-9e2ccac3c4d9.jpeg)
-Set the overlay to "no" as in the picture.
+
+Set the overlay to "no" as in the picture
+Done
+Reconnect USB, restart KlipperScreen service 
