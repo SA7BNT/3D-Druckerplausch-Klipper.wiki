@@ -173,4 +173,8 @@ You will now see
 
 Set the overlay to "no" as in the picture
 Done
-Reconnect USB, restart KlipperScreen service 
+Reconnect USB
+restart KlipperScreen service 
+```
+sudo systemctl restart KlipperScreen.service
+```
