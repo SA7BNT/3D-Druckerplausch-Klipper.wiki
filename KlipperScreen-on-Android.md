@@ -154,7 +154,7 @@ sudo service KlipperScreen start
 
 If you do not have touch on your device try this
 ```
-After you start the App press Device Configuration
+After you start the App press Device Configuration (on the top of your screen)
 then 
 Mouse Emulation->Mouse Emulation Mode->Large (Tablets)->OK->OK
 ```
