@@ -180,7 +180,7 @@ sudo systemctl restart KlipperScreen.service
 ```
 Side Note to get working over Wi-Fi instead of USB ADB
 
-Follow all steps Skip 3 and put this code in script instead under Step 4
+Follow all steps and put this code in script (launch_klipperscreen.sh) instead.
 ```
 #!/bin/bash
 DISPLAY=(your ip from blue screen):0 /home/pi/.KlipperScreen-env/bin/python3 /home/pi/KlipperScreen/screen.py
