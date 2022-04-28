@@ -184,5 +184,5 @@ Follow all steps Skip 3 and put this code in script instead under Step 4
 ```
 #!/bin/bash
 DISPLAY=(your ip from blue screen):0 /home/pi/.KlipperScreen-env/bin/python3 /home/pi/KlipperScreen/screen.py
-
+```
 With the Wi-Fi method you can create multiple scripts to push to separate devices however if you lose connection you'll have to restart the service to push to the devices again
